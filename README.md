@@ -3,7 +3,7 @@
 * **Học viên:** Nguyễn Đình Quốc
 * **Mã học viên (MHV):** `2A202601935`
 * **Dự án thực hiện:** **AI Support Radar** (Hệ thống phát hiện sớm học viên bế tắc và hỗ trợ Giảng viên can thiệp trúng đích)
-* **Tệp Metrics Pack chi tiết:** [metrics-pack.md](file:///d:/AITHUCCHIEN/Kh%C3%B3a%20h%E1%BB%8Dc/Track1_Day23_2A202601935_Nguyendinhquoc/metrics-pack.md)
+* **Tệp Metrics Pack chi tiết:**[ [metrics-pack.md](file:///d:/AITHUCCHIEN/Kh%C3%B3a%20h%E1%BB%8Dc/Track1_Day23_2A202601935_Nguyendinhquoc/metrics-pack.md)](https://github.com/wolfbundau/Track1_Day23_2A202601935_Nguyendinhquoc/blob/main/metrics-pack.md)
 * **Nhật ký tương tác AI:** [ai-support-log.md](file:///d:/AITHUCCHIEN/Kh%C3%B3a%20h%E1%BB%8Dc/Track1_Day23_2A202601935_Nguyendinhquoc/ai-support-log.md)
 
 ---
